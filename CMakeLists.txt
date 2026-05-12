@@ -32,8 +32,8 @@ include(cmake/folly_helpers.cmake)
 
 # 注册各 chapter（逐步取消注释）
 add_subdirectory(chapter_01_future_promise)
-# add_subdirectory(chapter_02_executor)
-# add_subdirectory(chapter_03_synchronized)
-# add_subdirectory(chapter_04_concurrent_containers)
+add_subdirectory(chapter_02_executor)
+add_subdirectory(chapter_03_synchronized)
+add_subdirectory(chapter_04_concurrent_containers)
 # add_subdirectory(chapter_05_dynamic_json)
 # add_subdirectory(chapter_06_try_expected)

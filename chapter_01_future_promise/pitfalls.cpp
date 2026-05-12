@@ -55,7 +55,9 @@ void pitfall1_no_executor() {
         });
 
     p.setValue(5);
-    std::cout << "  结果: " << std::move(f).get() << "\n";
+    // 先 get() 拿到值，再打印——避免主线程 cout 和 continuation 的 cout 交错输出
+    int val = std::move(f).get();
+    std::cout << "  结果: " << val << "\n";
 
     executor->join();
 }
