@@ -1,0 +1,1 @@
+add_folly_executable(ch10_format_string format_string.cpp)
